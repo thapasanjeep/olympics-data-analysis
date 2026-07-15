@@ -1,0 +1,11 @@
+# Data files (download separately - see data/README.md)
+data/*.csv
+!data/noc_regions.csv
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
